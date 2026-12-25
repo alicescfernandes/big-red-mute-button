@@ -4,7 +4,7 @@
   "name": "Bottom SMD_BQ25185",
   "content": "",
   "created_at": "2026-09-10 21:37:39",
-  "updated_at": "2026-09-18 23:51:55",
+  "updated_at": "2026-11-07 22:10:04",
   "stick": "",
   "documents": [
     {
@@ -25,7 +25,8 @@
         "9698a5ebc38f435fb5a5f9ff5b84927c": 4,
         "5cbe824183374fac8e4c1ae848199ce3": 2,
         "18ca651bb59148e5ba9f416596dc3e39": 1,
-        "9898ee5df20248a8b81c119709be7e49": 1
+        "9898ee5df20248a8b81c119709be7e49": 1,
+        "20b37122052a4452998e1fe41d6cf920": 1
       },
       "BOM": [
         [
@@ -61,21 +62,9 @@
         ],
         [
           "10uf",
-          1,
+          2,
           "C0402",
-          "C2",
-          {
-            "Manufacturer Part": "",
-            "Manufacturer": "",
-            "Supplier": "",
-            "Supplier Part": ""
-          }
-        ],
-        [
-          "1uf",
-          1,
-          "C0402",
-          "C4",
+          "C2,C4",
           {
             "Manufacturer Part": "",
             "Manufacturer": "",
@@ -86,13 +75,13 @@
         [
           "22uf",
           2,
-          "C0402",
+          "C0603",
           "C5,C6",
           {
-            "Manufacturer Part": "",
+            "Manufacturer Part": "C59461",
             "Manufacturer": "",
-            "Supplier": "",
-            "Supplier Part": ""
+            "Supplier": "LCSC",
+            "Supplier Part": "C59461"
           }
         ],
         [
@@ -193,9 +182,9 @@
         ],
         [
           "100k",
-          1,
+          2,
           "R0402",
-          "R7",
+          "R7,R8",
           {
             "Manufacturer Part": "",
             "Manufacturer": "",
@@ -228,11 +217,11 @@
           }
         ]
       ],
-      "updateTime": 1789721175,
+      "updateTime": 1791403679,
       "createTime": 1788624460,
       "histories": [],
       "created_at": "2026-09-05 17:07:40",
-      "updated_at": "2026-09-18 09:46:15"
+      "updated_at": "2026-10-07 21:07:59"
     },
     {
       "uuid": "f719bc7360c1bbff0b4985e4bfc15cd3",
@@ -244,10 +233,11 @@
       "master": "",
       "thumb": "/images/thumb-default.png",
       "components": {
+        "f8151fdc728a41ebbc304e11d39e5437": 2,
+        "0821ed6ea50c44f4909e4be7610e4198": 4,
+        "fafd024f554e426eb74cf4a204aa88b0": 8,
         "12f2b4a4d72948dd9aa4997aa80a0b77": 1,
         "12ec04a02cb54b98af05fc74f16c8bc5": 1,
-        "0821ed6ea50c44f4909e4be7610e4198": 6,
-        "fafd024f554e426eb74cf4a204aa88b0": 7,
         "1efb3a885b5b4aecb6d41221a8f4d86b": 2,
         "836a352767fb4c3eb3950ce67f6fe5ef": 1,
         "64304dfc6bbc40f7814d072737010e73": 2,
@@ -408,11 +398,11 @@
           }
         ]
       ],
-      "updateTime": 1789750729,
+      "updateTime": 1794089404,
       "createTime": 1789081164,
       "histories": [],
       "created_at": "2026-09-10 23:59:24",
-      "updated_at": "2026-09-18 17:58:49"
+      "updated_at": "2026-11-07 22:10:04"
     }
   ],
   "sort": [
@@ -422,5 +412,5 @@
   "title": "Bottom SMD_BQ25185",
   "foldername": "Bottom SMD_BQ25185",
   "schfilename": "Bottom SMD_BQ25185.json",
-  "schfilemtime": 1789721175254
+  "schfilemtime": 1791403679945
 }

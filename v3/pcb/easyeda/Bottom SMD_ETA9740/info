@@ -1,10 +1,10 @@
 {
   "uuid": "dc21731a3ae6312afdc2efa377844746",
-  "path": "Offline/Bottom SMD_ETA9760",
-  "name": "Bottom SMD_ETA9760",
+  "path": "Offline/Bottom SMD_ETA9740",
+  "name": "Bottom SMD_ETA9740",
   "content": "",
   "created_at": "2026-09-18 23:51:03",
-  "updated_at": "2026-09-19 15:24:37",
+  "updated_at": "2026-11-20 19:11:12",
   "stick": "",
   "documents": [
     {
@@ -21,9 +21,12 @@
         "20b37122052a4452998e1fe41d6cf920": 3,
         "68d341d4034e479caccffe501040f684": 1,
         "5cbe824183374fac8e4c1ae848199ce3": 4,
-        "9898ee5df20248a8b81c119709be7e49": 1,
         "f29f57ac58b24353a27984c5792bbc76": 5,
-        "54ffcc9f49ed491c8a57c203f51c7666": 1
+        "54ffcc9f49ed491c8a57c203f51c7666": 1,
+        "7b49f91c42fe464d9248e500bd3474be": 1,
+        "bcef6935bdbf403f838d408cf66387eb": 1,
+        "86371736f7254331ba9731b5430620d0": 1,
+        "f535a847367d4923be1c35d13d92f604": 1
       },
       "BOM": [
         [
@@ -53,20 +56,20 @@
           {
             "Manufacturer Part": "",
             "Manufacturer": "",
-            "Supplier": "",
-            "Supplier Part": ""
+            "Supplier": "LCSC",
+            "Supplier Part": "C23733"
           }
         ],
         [
           "10uF",
           2,
-          "C0402",
+          "C0603",
           "CIN,CUSB",
           {
             "Manufacturer Part": "",
             "Manufacturer": "",
-            "Supplier": "",
-            "Supplier Part": ""
+            "Supplier": "LCSC",
+            "Supplier Part": "C19702"
           }
         ],
         [
@@ -77,20 +80,56 @@
           {
             "Manufacturer Part": "",
             "Manufacturer": "",
-            "Supplier": "",
-            "Supplier Part": ""
+            "Supplier": "LCSC",
+            "Supplier Part": "C105226"
+          }
+        ],
+        [
+          "1uF",
+          1,
+          "C0805",
+          "CPORT",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C28323"
+          }
+        ],
+        [
+          "SMAJ5.0A-AT",
+          1,
+          "SMA_L4.3-W2.6-LS5.1-RD",
+          "D1",
+          {
+            "Manufacturer Part": "SMAJ5.0A-AT/TR13",
+            "Manufacturer": "Brightking(君耀电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C523242"
+          }
+        ],
+        [
+          "1206L300SLTHYR",
+          1,
+          "F1206",
+          "F1",
+          {
+            "Manufacturer Part": "1206L300SLTHYR",
+            "Manufacturer": "Littelfuse(美国力特)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C207041"
           }
         ],
         [
           "1uH",
           1,
-          "IND-SMD_L4.1-W4.1_SPM40XX",
+          "IND-SMD_L6.8-W6.8_SMMS0630",
           "L1",
           {
-            "Manufacturer Part": "74438357010",
-            "Manufacturer": "Wurth(伍尔特)",
+            "Manufacturer Part": "SMMS0630-1R0M",
+            "Manufacturer": "SXN(顺翔诺)",
             "Supplier": "LCSC",
-            "Supplier Part": "C5542269"
+            "Supplier Part": "C128684"
           }
         ],
         [
@@ -99,10 +138,10 @@
           "LED0603_RED",
           "LED1,LED2,LED3,LED4",
           {
-            "Manufacturer Part": "19-217/R6C-AL1M2VY/3T",
-            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Manufacturer Part": "",
+            "Manufacturer": "",
             "Supplier": "LCSC",
-            "Supplier Part": "C72044"
+            "Supplier Part": "C2286"
           }
         ],
         [
@@ -125,8 +164,8 @@
           {
             "Manufacturer Part": "",
             "Manufacturer": "",
-            "Supplier": "",
-            "Supplier Part": ""
+            "Supplier": "LCSC",
+            "Supplier Part": "C11702"
           }
         ],
         [
@@ -137,8 +176,8 @@
           {
             "Manufacturer Part": "",
             "Manufacturer": "",
-            "Supplier": "",
-            "Supplier Part": ""
+            "Supplier": "LCSC",
+            "Supplier Part": "C45956"
           }
         ],
         [
@@ -149,16 +188,16 @@
           {
             "Manufacturer Part": "",
             "Manufacturer": "",
-            "Supplier": "",
-            "Supplier Part": ""
+            "Supplier": "LCSC",
+            "Supplier Part": "C7465512"
           }
         ]
       ],
-      "updateTime": 1789827759,
+      "updateTime": 1795201173,
       "createTime": 1788624460,
       "histories": [],
       "created_at": "2026-09-05 17:07:40",
-      "updated_at": "2026-09-19 15:22:39"
+      "updated_at": "2026-11-20 18:59:33"
     },
     {
       "uuid": "66bd17e0ab8c1d2db0e60425ce41b82b",
@@ -169,13 +208,17 @@
       "master": "",
       "thumb": "/images/thumb-default.png",
       "components": {
+        "2ee8eb13a0124a108e622ce40c0c25a8": 1,
+        "2b64a4a35f964dc79d4564c8971337ab": 1,
+        "c74a5ddd0add4500b745ecf0d59ab737": 1,
+        "96f338bfe8334b40ba395e32a9c5a5a5": 1,
+        "f8151fdc728a41ebbc304e11d39e5437": 2,
         "f81e00908a77462f82a2f3e2e708f4eb": 1,
         "fafd024f554e426eb74cf4a204aa88b0": 3,
         "7568fee05bc44581b2c32625ae15b3f8": 1,
-        "12f2b4a4d72948dd9aa4997aa80a0b77": 1,
         "1efb3a885b5b4aecb6d41221a8f4d86b": 4,
         "64304dfc6bbc40f7814d072737010e73": 2,
-        "0821ed6ea50c44f4909e4be7610e4198": 5,
+        "0821ed6ea50c44f4909e4be7610e4198": 3,
         "c9e077694ab54806aca4544641919bdc": 1,
         "53317464f86440ca8db403840fb0a1ff": 1
       },
@@ -332,19 +375,19 @@
           }
         ]
       ],
-      "updateTime": 1789827877,
+      "updateTime": 1795201872,
       "createTime": 1789081164,
       "histories": [],
       "created_at": "2026-09-10 23:59:24",
-      "updated_at": "2026-09-19 15:24:37"
+      "updated_at": "2026-11-20 19:11:12"
     }
   ],
   "sort": [
     "7922b3a42328688cf9efc694ed9f3b65",
     "b58283a78a46c0013b7f5ff1aac49d50"
   ],
-  "title": "Bottom SMD_ETA9760",
-  "foldername": "Bottom SMD_ETA9760",
-  "schfilename": "Bottom SMD_ETA9760.json",
-  "schfilemtime": 1789827759390
+  "title": "Bottom SMD_ETA9740",
+  "foldername": "Bottom SMD_ETA9740",
+  "schfilename": "Bottom SMD_ETA9740.json",
+  "schfilemtime": 1795201173961
 }
